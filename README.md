@@ -101,8 +101,8 @@ cmake --build .
 
 ## 👥 Nhóm phát triển (Contributors)
 
-* **Thành viên 1:** [Tên của bạn](https://github.com) - *Phụ trách Core C++ & Embedded Firmware*
-* **Thành viên 2:** [Tên bạn của bạn](https://github.com) - *Phụ trách Computer Vision & AI Models*
+* **Leader  1:** [Nguyễn Duy Hưng](https://github.com/nguyenduyhung11102008-collab) 
+* **Thành viên 2:** [Tris Nguyên](https://github.com/trisnguyeen2008)
 
 ---
 
