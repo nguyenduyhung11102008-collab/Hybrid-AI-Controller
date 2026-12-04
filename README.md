@@ -102,7 +102,7 @@ cmake --build .
 ## 👥 Nhóm phát triển (Contributors)
 
 * **Leader  1:** [Nguyễn Duy Hưng](https://github.com/nguyenduyhung11102008-collab) 
-* **Thành viên 2:** [Tris Nguyên](https://github.com/trisnguyeen2008)
+* **Thành viên 2:** [Tris Nguyeen](https://github.com/trisnguyeen2008)
 
 ---
 
