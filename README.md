@@ -99,9 +99,9 @@ g++ car_sim.cpp -o car_sim.exe -lws2_32 -lgdi32
 ## 🗺️ Lộ trình phát triển (Roadmap)
 
 - [x] Khởi tạo cấu trúc dự án & Thiết kế kiến trúc 3 tầng.
-- [ ] **Giai đoạn 1:** Hoàn thiện module bắt góc nghiêng đầu và nháy mắt bằng MediaPipe (`ai_python`).
-- [ ] **Giai đoạn 2:** Xây dựng bộ lọc làm mượt tín hiệu và game giả lập xe 2D bằng C++ (`core_cpp`).
-- [ ] **Giai đoạn 3:** Tích hợp luồng nhận diện giọng nói đa phương thức.
+- [x] **Giai đoạn 1:** Hoàn thiện module bắt góc nghiêng đầu và nháy mắt bằng MediaPipe (`ai_python`).
+- [x] **Giai đoạn 2:** Xây dựng bộ lọc làm mượt tín hiệu và game giả lập xe 2D bằng C++ (`core_cpp`).
+- [x] **Giai đoạn 3:** Tích hợp luồng nhận diện giọng nói đa phương thức.
 - [ ] **Giai đoạn 4:** Hoàn thiện firmware ESP32 và thử nghiệm thực tế trên xe mô hình (`firmware_esp32`).
 
 ---
