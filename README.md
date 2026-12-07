@@ -60,32 +60,40 @@ Hybrid-AI-Controller/
 
 ## ⚙️ Hướng dẫn cài đặt & Chạy thử (Getting Started)
 
+## ⚙️ Hướng dẫn cài đặt & Chạy thử (Getting Started)
+
 ### 1. Yêu cầu hệ thống
-* **Hệ điều hành:** Windows 10/11 hoặc Linux (Ubuntu 20.04+).
-* **Phần mềm:** Python 3.10+, Trình biên dịch C++ (GCC/MinGW hoặc MSVC), CMake, PlatformIO (nếu nạp mạch thật).
-* **Phần cứng:** Webcam, Micro, Mạch ESP32 + Mạch cầu H L298N (tùy chọn).
+* **Hệ điều hành:** Windows 10/11.
+* **Phần mềm:** Python 3.11, Trình biên dịch C++ (`MinGW / g++`).
+* **Phần cứng:** Webcam và Micro tích hợp hoặc rời.
 
 ### 2. Cài đặt tầng AI (Python)
-Mở terminal tại thư mục gốc của dự án và chạy các lệnh sau:
+Mở Terminal tại thư mục `ai_python` và cài đặt toàn bộ thư viện qua 1 lệnh:
 
 ```bash
 cd ai_python
-python -m venv venv
-.\venv\Scripts\activate
-pip install opencv-python mediapipe numpy
+pip install -r requirements.txt
 ```
 
-### 3. Biên dịch tầng lõi (C++)
+### 3. Biên dịch tầng điều phối & Giả lập 2D (C++)
+Mở một tab Terminal thứ hai tại thư mục `core_cpp` và biên dịch file giả lập xe:
+
 ```bash
 cd core_cpp
-mkdir build && cd build
-cmake ..
-cmake --build .
+g++ car_sim.cpp -o car_sim.exe -lws2_32 -lgdi32
 ```
 
-### 4. Chạy hệ thống
-1. Khởi chạy chương trình nhận diện AI: `python ai_python/main.py`
-2. Khởi chạy bộ điều phối C++: `./core_cpp/build/controller`
+### 4. Khởi chạy hệ thống
+1. **Bật xe giả lập C++:** Chạy `.\car_sim.exe` (tại Terminal `core_cpp`).
+2. **Bật bộ nhận diện AI:** Chạy `python head_tracker.py` (tại Terminal `ai_python`).
+
+### 🎮 Bảng điều khiển đa phương thức
+* **Nghiêng / Cúi / Ngẩng đầu:** Tiến, lùi, rẽ trái, rẽ phải.
+* **Nhắm mắt (> 0.35 giây):** Bật / Tắt đèn pha chiếu sáng.
+* **Khẩu lệnh giọng nói:**
+  * *"Tăng tốc"* / *"Turbo"*: Kích hoạt tốc độ cao (xe đổi màu đỏ cam).
+  * *"Dừng lại"* / *"Stop"*: Phanh khẩn cấp ngay lập tức.
+  * *"Bình thường"* / *"Hủy"*: Trả quyền điều khiển về cử chỉ đầu.
 
 ---
 
