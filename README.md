@@ -58,7 +58,6 @@ Hybrid-AI-Controller/
 
 ---
 
-## ⚙️ Hướng dẫn cài đặt & Chạy thử (Getting Started)
 
 ## ⚙️ Hướng dẫn cài đặt & Chạy thử (Getting Started)
 
