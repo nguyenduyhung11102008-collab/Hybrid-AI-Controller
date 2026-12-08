@@ -20,7 +20,6 @@ Dự án giải quyết bài toán tương tác người - máy không chạm (T
 * **Nhận diện nháy mắt (Eye Aspect Ratio - EAR):** Kích hoạt các chức năng phụ trợ (bật đèn, còi hoặc phanh khẩn cấp) thông qua cử chỉ nháy mắt có chủ đích.
 * **Điều khiển bằng khẩu lệnh (Voice Commands):** Nhận diện từ khóa ngoại tuyến tốc độ cao (Ví dụ: *"Tăng tốc"*, *"Dừng lại"*, *"Chế độ tự động"*).
 * **Cơ chế an toàn (Fail-safe):** Tự động ngắt động cơ phần cứng nếu mất kết nối tín hiệu quá `500ms`.
-
 ---
 
 ## 🏗️ Kiến trúc hệ thống (System Architecture)
